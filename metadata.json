@@ -1,0 +1,6 @@
+{
+  "name": "Nothing Before Coffee",
+  "description": "Nothing Before Coffee — Immersive 3D specialty coffee experience, complete café menu showcase, brand story, and store locator featuring Kudasan Gandhinagar and cafés across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
